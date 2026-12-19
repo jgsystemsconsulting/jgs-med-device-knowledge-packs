@@ -1,6 +1,6 @@
 <!--
-Copyright (c) 2026 JG Systems Consulting Ltd. MIT License (see LICENSE).
-SPDX-License-Identifier: MIT
+Copyright (c) 2026 JG Systems Consulting Ltd. MPL-2.0 License (see LICENSE).
+SPDX-License-Identifier: MPL-2.0
 -->
 
 # Security & Licensing Policy
@@ -17,7 +17,7 @@ is the org's shared, monitored support inbox.
 - Please allow private disclosure: give us a reasonable window to remediate before any
   public discussion.
 
-This is open-source software provided under the MIT licence (tooling) with no warranty.
+This is open-source software provided under the MPL-2.0 licence (tooling) with no warranty.
 There is **no bug-bounty programme**; reports are handled on a best-effort basis.
 
 ## Reporting a licensing concern

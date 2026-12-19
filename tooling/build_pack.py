@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 JG Systems Consulting Ltd. — MIT License (see LICENSE).
-# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 JG Systems Consulting Ltd. — MPL-2.0 License (see LICENSE).
+# SPDX-License-Identifier: MPL-2.0
 """
 build_pack.py — scaffold a new knowledge pack and record its provenance.
 
@@ -14,7 +14,7 @@ README ("How a pack is built"). It does the deterministic, mechanical parts:
 
 The *content generation* steps (text extraction, chapter-offset mapping, and the
 per-chapter reference-depth synthesis) are performed by an agent following
-docs/PACK-SPEC.md, using the MIT-licensed jgs-reference-skill engine for extraction
+docs/PACK-SPEC.md, using the MPL-2.0-licensed jgs-reference-skill engine for extraction
 (a fork of book-to-skill):
     https://github.com/jgsystemsconsulting/jgs-reference-skill
 
@@ -77,7 +77,7 @@ TODO: reproduce the source's full licence text / terms here. For public-domain
 OMG sources, reproduce the licence summary and the obligations carried forward.
 
 NOTE: This licence governs the CONTENT of this pack and is independent of the
-repository's MIT licence (which covers tooling only).
+repository's MPL-2.0 licence (which covers tooling only).
 """
 
 

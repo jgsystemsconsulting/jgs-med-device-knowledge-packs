@@ -1,6 +1,6 @@
 <!--
-Copyright (c) 2026 JG Systems Consulting Ltd. - MIT License (see ../LICENSE).
-SPDX-License-Identifier: MIT
+Copyright (c) 2026 JG Systems Consulting Ltd. - MPL-2.0 License (see ../LICENSE).
+SPDX-License-Identifier: MPL-2.0
 -->
 
 # Pack Specification
@@ -68,7 +68,7 @@ build:
   built_on: "[YYYY-MM-DD]"
 notes: >
   Example: a CC BY-NC-SA source yields a pack released under the same licence as the
-  source, not the repo's MIT. Non-commercial; attribution and share-alike carried
+  source, not the repo's MPL-2.0. Non-commercial; attribution and share-alike carried
   forward.
 ```
 

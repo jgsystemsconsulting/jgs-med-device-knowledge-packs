@@ -1,6 +1,6 @@
 <!--
-Copyright (c) 2026 JG Systems Consulting Ltd. - MIT License (see ../LICENSE).
-SPDX-License-Identifier: MIT
+Copyright (c) 2026 JG Systems Consulting Ltd. - MPL-2.0 License (see ../LICENSE).
+SPDX-License-Identifier: MPL-2.0
 -->
 
 # Source Vetting
@@ -130,13 +130,13 @@ When a source is Tier 2, the pack inherits its obligations:
 - **Attribution (BY)**: `PACK.yaml` records title, author/publisher, version, URL; the
   pack `LICENSE` file reproduces the source notice.
 - **Share-alike (SA)**: the pack's *content* is released under the same licence as the
-  source (not the repo's MIT). State this in the pack `LICENSE`.
+  source (not the repo's MPL-2.0). State this in the pack `LICENSE`.
 - **Non-commercial (NC)**: the pack is flagged `commercial_use: false` in `PACK.yaml`.
-  The repo tooling (MIT) is separate from pack *content* licences.
+  The repo tooling (MPL-2.0) is separate from pack *content* licences.
 - **Trademark / no-endorsement**: do not imply the source's authors endorse the pack;
   do not use a trademarked spec name on a transformed work (OMG rule).
 
-The repository tooling and scaffolding are MIT. **Pack content licences are independent
+The repository tooling and scaffolding are MPL-2.0. **Pack content licences are independent
 and per-pack**: a pack folder always contains its own `LICENSE`.
 
 ---

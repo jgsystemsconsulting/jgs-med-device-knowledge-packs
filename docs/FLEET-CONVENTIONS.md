@@ -1,6 +1,6 @@
 <!--
-Copyright (c) 2026 JG Systems Consulting Ltd. MIT License (see ../LICENSE).
-SPDX-License-Identifier: MIT
+Copyright (c) 2026 JG Systems Consulting Ltd. MPL-2.0 License (see ../LICENSE).
+SPDX-License-Identifier: MPL-2.0
 -->
 
 # Fleet conventions
@@ -53,7 +53,7 @@ runs against that repo.
 
 Pack content licence lives with the pack (`packs/<slug>/LICENSE` and per-pack
 NOTICE attribution). Repository tooling, scaffolding, docs chrome, and gates are
-MIT under the root `LICENSE`. Do not relicense pack content under the repo MIT
+MPL-2.0 under the root `LICENSE`. Do not relicense pack content under the repo MPL-2.0
 line.
 
 ## Link-policy host lockstep

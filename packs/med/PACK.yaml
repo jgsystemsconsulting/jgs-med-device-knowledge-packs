@@ -2,7 +2,7 @@ slug: med
 kind: orchestrator
 title: "Medical Device Orchestrator: routes questions to the right knowledge packs"
 publisher: JG Systems Consulting Ltd
-license: MIT (tooling; orchestrator carries no source content)
+license: MPL-2.0 (tooling; orchestrator carries no source content)
 license_tier: 1
 commercial_use: true
 notes: >

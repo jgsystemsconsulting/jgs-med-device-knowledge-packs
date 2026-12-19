@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 JG Systems Consulting Ltd. — MIT License (see LICENSE).
-# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 JG Systems Consulting Ltd. — MPL-2.0 License (see LICENSE).
+# SPDX-License-Identifier: MPL-2.0
 """
 check_overlap.py — multi-pack chapter-basename collision gate.
 

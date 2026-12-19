@@ -5,7 +5,7 @@ version: 0.1.0
 date-released: 2026-09-24
 url: "https://github.com/jgsystemsconsulting/jgs-med-device-knowledge-packs"
 repository-code: "https://github.com/jgsystemsconsulting/jgs-med-device-knowledge-packs"
-license: MIT
+license: MPL-2.0
 type: software
 keywords:
   - med-device

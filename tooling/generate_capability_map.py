@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 JG Systems Consulting Ltd. — MIT License (see LICENSE).
-# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 JG Systems Consulting Ltd. — MPL-2.0 License (see LICENSE).
+# SPDX-License-Identifier: MPL-2.0
 """
 generate_capability_map.py — rebuild docs/capability-pack-map.json from
 classification-rules.json + capability-pack-map-note-overrides.json (MAP-21-02/03/04).

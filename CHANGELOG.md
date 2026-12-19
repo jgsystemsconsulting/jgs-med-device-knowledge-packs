@@ -1,6 +1,6 @@
 <!--
-Copyright (c) 2026 JG Systems Consulting Ltd.: MIT License (see LICENSE).
-SPDX-License-Identifier: MIT
+Copyright (c) 2026 JG Systems Consulting Ltd.: MPL-2.0 License (see LICENSE).
+SPDX-License-Identifier: MPL-2.0
 -->
 
 # Changelog

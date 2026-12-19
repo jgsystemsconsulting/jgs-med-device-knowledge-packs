@@ -1,5 +1,5 @@
-# Copyright (c) 2026 JG Systems Consulting Ltd. — MIT License (see ../../LICENSE).
-# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 JG Systems Consulting Ltd. — MPL-2.0 License (see ../../LICENSE).
+# SPDX-License-Identifier: MPL-2.0
 #
 # RR-S-12 CI quality gate. Self-contained (inline bash + python3 stdlib only); never
 # executes checked-out repository code. Runs on push to main and on every PR.

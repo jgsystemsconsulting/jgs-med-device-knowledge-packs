@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Copyright (c) 2026 JG Systems Consulting Ltd. — MIT License (see LICENSE).
-# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 JG Systems Consulting Ltd. — MPL-2.0 License (see LICENSE).
+# SPDX-License-Identifier: MPL-2.0
 #
 # Thin wrapper around install.py so `./install.sh [--agent NAME] [--list-agents]
 # [--dry-run] [--flat] [--target DIR]` works on Unix-like systems. All arguments

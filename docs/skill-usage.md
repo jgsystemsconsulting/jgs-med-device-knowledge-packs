@@ -1,6 +1,6 @@
 <!--
-Copyright (c) 2026 JG Systems Consulting Ltd. MIT License (see ../LICENSE).
-SPDX-License-Identifier: MIT
+Copyright (c) 2026 JG Systems Consulting Ltd. MPL-2.0 License (see ../LICENSE).
+SPDX-License-Identifier: MPL-2.0
 -->
 
 # Using the knowledge packs
@@ -63,7 +63,7 @@ Modes and gates:
 Every claim cites a file read that session, as `[slug chNN]`, `[slug index]`, or
 `[slug glossary|patterns|cheatsheet]`, and every answer ends with a **Sources** block
 listing each pack's source and licence (Licences table, else `Public Domain (US Government work)`;
-signposts as `MIT (signpost)`; NC/SA terms in full). Host modes: with sub-agents it reads
+signposts as `MPL-2.0 (signpost)`; NC/SA terms in full). Host modes: with sub-agents it reads
 packs in parallel (failed brief reruns in the main thread); otherwise in sequence; on
 transform installs it reads the inlined index files, names chapters as follow-ups, and
 labels the answer `index-level`; when no member file is readable it reports the route only
@@ -82,4 +82,4 @@ only know their one source.
 Pack **content** is licensed under its source's own terms (see each `packs/<slug>/LICENSE`
 and the root `NOTICE`). Non-commercial (NC) packs may not be used for commercial purposes;
 share-alike (SA) packs must keep their licence on any derivative. The repository **tooling**
-is MIT. See [LICENSING.md](LICENSING.md).
+is MPL-2.0. See [LICENSING.md](LICENSING.md).

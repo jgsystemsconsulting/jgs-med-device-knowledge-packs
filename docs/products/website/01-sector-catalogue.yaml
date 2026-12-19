@@ -1,5 +1,5 @@
-# Copyright (c) 2026 JG Systems Consulting Ltd. MIT License (see ../../../LICENSE).
-# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 JG Systems Consulting Ltd. MPL-2.0 License (see ../../../LICENSE).
+# SPDX-License-Identifier: MPL-2.0
 #
 # RR-B-19 marketing-content entry: AI-ingestible product YAML for the public website.
 # Features / positioning only. NO pricing.
@@ -14,7 +14,7 @@ product_class: agent-skills
 status: live
 version: "0.1.0"
 repository: https://github.com/jgsystemsconsulting/jgs-med-device-knowledge-packs
-license: MIT (tooling); pack content under each source's own licence
+license: MPL-2.0 (tooling); pack content under each source's own licence
 vendor: JG Systems Consulting Ltd.
 
 positioning: >

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 JG Systems Consulting Ltd. — MIT License (see LICENSE).
-# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 JG Systems Consulting Ltd. — MPL-2.0 License (see LICENSE).
+# SPDX-License-Identifier: MPL-2.0
 """
 check_release.py — local release-readiness gate for jgs-med-device-knowledge-packs (sector template).
 
@@ -68,7 +68,7 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent.parent
 
 REQUIRED_FILES = [
-    "LICENSE", "COPYRIGHT", "NOTICE", "README.md", "CHANGELOG.md", "SECURITY.md",
+    "LICENSE", "TRADEMARKS.md", "COPYRIGHT", "NOTICE", "README.md", "CHANGELOG.md", "SECURITY.md",
     "CODE_OF_CONDUCT.md", "CONTRIBUTING.md", "SKILLS.md", "RELEASE-INFO.txt",
     ".gitignore", "catalog.json",
     ".claude-plugin/marketplace.json", ".claude-plugin/plugin.json",
@@ -119,7 +119,7 @@ def load_banned_hosts() -> list[str]:
 # Authored-file header sentinels (RR-B-03/04) — checked on JGSC-authored files only,
 # never on pack content (which carries the source's licence).
 HEADER_SENTINEL = "Copyright (c) 2026 JG Systems Consulting Ltd."
-SPDX_SENTINEL = "SPDX-License-Identifier: MIT"
+SPDX_SENTINEL = "SPDX-License-Identifier: MPL-2.0"
 
 # P12 html-assets: first-party allowlist for the docs/*.html self-containment scan.
 FIRST_PARTY_HOSTS = {"github.com", "jgsystemsconsulting.github.io"}
@@ -1210,7 +1210,7 @@ def main() -> int:
         fail(errs, f"[map-replay] generate_capability_map failed to run: {e}")
 
     # 7. authored-file headers (root + docs + tooling + installers; NOT packs/)
-    authored = [ROOT / "README.md", ROOT / "SECURITY.md", ROOT / "CODE_OF_CONDUCT.md",
+    authored = [ROOT / "TRADEMARKS.md", ROOT / "README.md", ROOT / "SECURITY.md", ROOT / "CODE_OF_CONDUCT.md",
                 ROOT / "CHANGELOG.md", ROOT / "SKILLS.md", ROOT / "CONTRIBUTING.md",
                 ROOT / "install.py", ROOT / "install.sh", ROOT / "install.ps1",
                 ROOT / "tooling/validate_pack.py", ROOT / "tooling/build_pack.py",

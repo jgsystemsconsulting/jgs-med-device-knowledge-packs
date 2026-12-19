@@ -16,5 +16,5 @@
   <text x="400" y="310" font-family="ui-monospace, Consolas, monospace" font-size="26" fill="#f4f2ec">00</text>
   <line x1="48" y1="605" x2="1152" y2="605" stroke="#2a2d33"/>
   <text x="56" y="640" font-family="ui-monospace, Consolas, monospace" font-size="18" fill="#6b7078">1 PACKS · 0 SIGNPOSTS · FILTER ON packs.html</text>
-  <text x="1144" y="640" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="18" fill="#6b7078">PUBLIC  ·  MIT</text>
+  <text x="1144" y="640" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="18" fill="#6b7078">PUBLIC  ·  MPL-2.0</text>
 </svg>

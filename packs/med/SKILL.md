@@ -47,7 +47,7 @@ Each pack brief returns at most 10 claims of at most two sentences, each with a 
 ### Citations and Sources
 
 Cite only files read this session, in these forms: `[slug chNN]`, `[slug index]`,
-`[slug glossary|patterns|cheatsheet]`. Drop uncited claims. Agreeing claims merge into one statement carrying every citation. Where the packs are silent, say so; no fallback to model memory. Every answer ends with a **Sources** block listing each pack's slug, its `**Source**` line, and its licence. Content-pack licences come from the Licences table, else the label `Public Domain (US Government work)`. Signpost lines read `MIT (signpost)`. Non-commercial and share-alike terms appear in full.
+`[slug glossary|patterns|cheatsheet]`. Drop uncited claims. Agreeing claims merge into one statement carrying every citation. Where the packs are silent, say so; no fallback to model memory. Every answer ends with a **Sources** block listing each pack's slug, its `**Source**` line, and its licence. Content-pack licences come from the Licences table, else the label `Public Domain (US Government work)`. Signpost lines read `MPL-2.0 (signpost)`. Non-commercial and share-alike terms appear in full.
 
 ### Deliverable stage chains
 
@@ -130,5 +130,5 @@ noted and skipped; if none remain, fall back to route-only.
 - `/med` never overwrites an existing file without a yes at a gate.
 
 ---
-*Orchestrator content © JG Systems Consulting Ltd. (MIT). Pack names and source titles
+*Orchestrator content © JG Systems Consulting Ltd. (MPL-2.0). Pack names and source titles
 are identified for routing only; each pack keeps its own licence.*

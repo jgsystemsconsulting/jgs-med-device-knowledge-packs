@@ -1,6 +1,6 @@
 <!--
-Copyright (c) 2026 JG Systems Consulting Ltd. - MIT License (see ../LICENSE).
-SPDX-License-Identifier: MIT
+Copyright (c) 2026 JG Systems Consulting Ltd. - MPL-2.0 License (see ../LICENSE).
+SPDX-License-Identifier: MPL-2.0
 -->
 
 # Licensing & Reconstitution Justification
@@ -17,7 +17,7 @@ A knowledge pack has two separable layers, licensed independently:
 
 | Layer | What it is | Licence |
 |-------|-----------|---------|
-| **Tooling & scaffolding** | The repo: `tooling/`, installers, docs, CI, pack structure | **MIT** (JG Systems Consulting Ltd.) |
+| **Tooling & scaffolding** | The repo: `tooling/`, installers, docs, CI, pack structure | **MPL-2.0** (JG Systems Consulting Ltd.) |
 | **Pack content** | The reconstructed reference notes inside `packs/<slug>/` | **The upstream source's own licence** (see each `packs/<slug>/LICENSE` and the root `NOTICE`) |
 
 The machinery is permissively licensed; the *knowledge* keeps whatever obligations its

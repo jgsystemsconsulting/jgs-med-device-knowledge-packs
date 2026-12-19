@@ -1,12 +1,12 @@
 <!--
-Copyright (c) 2026 JG Systems Consulting Ltd. - MIT License (see LICENSE).
-SPDX-License-Identifier: MIT
+Copyright (c) 2026 JG Systems Consulting Ltd. - MPL-2.0 License (see LICENSE).
+SPDX-License-Identifier: MPL-2.0
 -->
 
 <h1 align="center">jgs-med-device-knowledge-packs</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/license-MIT%20(tooling)-blue" alt="License: MIT (tooling)">
+  <img src="https://img.shields.io/badge/license-MPL--2.0%20(tooling)-blue" alt="License: MPL-2.0 (tooling)">
   <img src="https://img.shields.io/badge/version-0.2.0-green" alt="Version 0.2.0">
 </p>
 
@@ -24,7 +24,7 @@ SPDX-License-Identifier: MIT
   clinical evaluation, cybersecurity, and the UKCA/CE route.</strong>
 </p>
 
-**Copyright (c) 2026 JG Systems Consulting Ltd. - MIT License (tooling); pack content under each source's own licence (see [NOTICE](NOTICE)).**
+**Copyright (c) 2026 JG Systems Consulting Ltd. - MPL-2.0 License (tooling); pack content under each source's own licence (see [NOTICE](NOTICE)).**
 
 ---
 
@@ -79,8 +79,8 @@ gates exit 0.
 
 Two separable layers:
 
-- **Tooling and scaffolding:** [MIT](LICENSE) (JG Systems Consulting Ltd.).
+- **Tooling and scaffolding:** [MPL-2.0](LICENSE) (JG Systems Consulting Ltd.).
 - **Pack content:** each pack carries its source's own licence, declared in
-  `packs/<slug>/LICENSE` and `packs/<slug>/PACK.yaml`, independent of the repo's MIT
+  `packs/<slug>/LICENSE` and `packs/<slug>/PACK.yaml`, independent of the repo's MPL-2.0
   licence. Attributions live in [NOTICE](NOTICE); the model is set out in
   [docs/LICENSING.md](docs/LICENSING.md).

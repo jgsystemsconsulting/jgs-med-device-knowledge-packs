@@ -6,7 +6,7 @@ Copyright (c) 2026 JG Systems Consulting Ltd.
 
 This product contains two separately licensed layers:
 
-1. TOOLING & SCAFFOLDING (MIT License, JG Systems Consulting Ltd.)
+1. TOOLING & SCAFFOLDING (Mozilla Public License 2.0, JG Systems Consulting Ltd.)
    Everything outside packs/<slug>/: tooling/, docs/, installers, CI, repo structure.
 
 2. PACK CONTENT (each content pack under its upstream open source's own licence)
@@ -57,7 +57,7 @@ derives from MDCG guidance hosted by the European Commission, from Regulation
 product.
 -----------------------------------------------------------------------------------
 
-The build pipeline uses the jgs-reference-skill extraction engine (MIT License,
+The build pipeline uses the jgs-reference-skill extraction engine (MPL-2.0,
 © JG Systems Consulting Ltd; a fork of book-to-skill, © the book-to-skill authors).
 It is a build tool, not a packaged source.
 -----------------------------------------------------------------------------------

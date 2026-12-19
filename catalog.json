@@ -3,7 +3,7 @@
   "repository": "jgs-med-device-knowledge-packs",
   "sector_slug": "med-device",
   "scope": "Medical Device",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "updated": "2026-09-24",
   "packs": [
     {
